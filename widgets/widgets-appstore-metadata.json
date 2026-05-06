@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "widgets": [
+    {
+      "sha-256": "9818ee6c9c6064883749f721dffbbf31c1d88021ec8552d5017912bbf361c64b",
+      "name": "Combobox",
+      "version": "2.6.2",
+      "appStoreVersionGuid": "acfc1935-5b3b-4d4b-9370-a09635e7becd"
+    },
+    {
+      "sha-256": "68344f56b25d45f9b8db15ea5f1de6fa74323c0011df11e3f27cec10ab5226d2",
+      "name": "Image",
+      "version": "1.4.3",
+      "appStoreVersionGuid": "1321ab1b-0826-4ebc-b041-bc5053b3d3f0"
+    }
+  ]
+}
